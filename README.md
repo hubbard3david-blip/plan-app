@@ -1,1 +1,1 @@
-# plan-app
+# plant-app
